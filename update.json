@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.3.0",
+  "versionCode": 9,
+  "versionName": "2.4.0",
   "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/releases/latest/download/app-release.apk",
-  "notes": "Adds QR scanning, PNG/JPG/PDF export, smoother screen animations, and bug fixes."
+  "notes": "Fixes scanner camera startup with retry support and validates every QR type format."
 }
