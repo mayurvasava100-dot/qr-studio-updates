@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2.1.1",
+  "versionCode": 4,
+  "versionName": "2.1.2",
   "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/releases/latest/download/app-release.apk",
-  "notes": "Fixes the Android Internet permission so the in-app update checker works correctly."
+  "notes": "All user-facing messages are now written in professional English."
 }
