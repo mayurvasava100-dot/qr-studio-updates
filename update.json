@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.2.0",
+  "versionCode": 7,
+  "versionName": "2.2.1",
   "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/releases/latest/download/app-release.apk",
-  "notes": "Downloads updates inside the app and opens the Android installer automatically."
+  "notes": "Adds in-app update downloading with progress and opens the Android installer automatically."
 }
