@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2.1",
+  "versionCode": 8,
+  "versionName": "2.3.0",
   "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/releases/latest/download/app-release.apk",
-  "notes": "Adds in-app update downloading with progress and opens the Android installer automatically."
+  "notes": "Adds QR scanning, PNG/JPG/PDF export, smoother screen animations, and bug fixes."
 }
