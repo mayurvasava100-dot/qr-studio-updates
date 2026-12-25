@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.5.0",
+  "versionCode": 11,
+  "versionName": "2.5.1",
   "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/releases/latest/download/app-release.apk",
-  "notes": "Fixes the Android scanner null-reference error, improves scanner startup and retry handling, and adds validation for every QR type."
+  "notes": "Fixes About version display, renames the app to QR STUDIO, and uses a cache-safe update manifest URL."
 }
