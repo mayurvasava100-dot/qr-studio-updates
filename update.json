@@ -1,6 +1,6 @@
 {
   "versionCode": 13,
   "versionName": "2.6.1",
-  "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/raw/refs/heads/main/app-arm64-v8a-release.apk",
+  "apkUrl": "https://media.githubusercontent.com/media/mayurvasava100-dot/qr-studio-updates/main/app-arm64-v8a-release.apk",
   "notes": "Fixes Android installation compatibility by using an arm64-v8a APK for modern 64-bit devices."
 }
