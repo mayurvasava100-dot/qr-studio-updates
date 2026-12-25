@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/releases/latest/download/app-release.apk",
-  "notes": "Fixes About version display, renames the app to QR STUDIO, and uses a cache-safe update manifest URL."
+  "versionCode": 12,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/mayurvasava100-dot/qr-studio-updates/raw/refs/heads/main/app-armeabi-v7a-release.apk",
+  "notes": "Professional update with scanner stability, validation fixes, searchable history, privacy controls, export improvements, and a smoother in-app update flow."
 }
